@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lutfi Moch Arif Mashuri | Portfolio</title>
+  <meta name="description" content="Portfolio Lutfi Moch Arif Mashuri - Informatics Engineering Student & IT Enthusiast" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Portfolio<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Ganti tema"><i data-lucide="sun"></i></button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge"><i class="dot"></i> Tersedia untuk Magang &amp; Kolaborasi IT</span>
+          <h1>Lutfi Moch. Arif Mashuri</h1>
+          <h2>Informatics Engineering Student </h2>
+          <p class="typing"><span class="prompt">&gt;_</span> <span id="typed"></span><span class="cursor"></span></p>
+          <p class="hero-desc">
+            Mahasiswa Informatika yang ingin explore hal baru.
+          </p>
+          <div class="hero-btns">
+            <a href="assets/Tentang Saya.pdf" class="btn btn-primary" download><i data-lucide="download"></i> Download CV</a>
+            <a href="#projects" class="btn btn-outline">Explore My Projects <i data-lucide="arrow-down"></i></a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/TR-14.jpg" alt="Foto Lutfi" onerror="this.style.display='none'" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-sub">Profil singkat, latar belakang akademik, serta tujuan karier di bidang Teknik Informatika.</p>
+
+        <div class="about-grid">
+          <aside class="card profile-card">
+            <div class="profile-photo">
+              <img src="assets/lupi.jpg" alt="Foto profil" onerror="this.style.display='none'" />
+            </div>
+            <ul class="contact-mini">
+              <li><i data-lucide="mail"></i> lutfimashuri06@email.com</li>
+              <li><i data-lucide="phone"></i> +62 851-8866-0656</li>
+              <li><i data-lucide="map-pin"></i> Bojonegoro</li>
+            </ul>
+          </aside>
+
+          <div class="about-right">
+            <div class="card desc-card">
+              <h3>Deskripsi Profil &amp; Tujuan Karier</h3>
+              <p>
+                Saya merupakan mahasiswa semester 1 Program Studi Teknik Informatika di Universitas Nahdlatul Ulama Sunan Giri Bojonegoro. 
+                memiliki minat dan ketertarikan pada bidang teknologi informasi, jaringan komputer, pengembangan website, serta desain grafis. 
+                Memiliki kemampuan dalam mempelajari dan mengembangkan keterampilan di bidang teknologi, serta mampu beradaptasi dengan lingkungan baru. 
+                Pribadi yang disiplin, bertanggung jawab, komunikatif, kreatif, dan mampu bekerja secara individu maupun dalam tim. 
+                Memiliki semangat belajar yang tinggi serta komitmen untuk terus meningkatkan kompetensi dan mengembangkan potensi diri.
+              </p>
+              <p>
+                Memiliki tujuan untuk menjadi profesional di bidang Teknologi Informasi, 
+                khususnya dalam bidang jaringan komputer, administrasi server, dan pengembangan web. 
+                Berkomitmen untuk terus meningkatkan keterampilan teknis, memperluas pengalaman, 
+                serta mengembangkan solusi teknologi yang inovatif, efektif, dan bermanfaat.
+              </p>
+            </div>
+            <div class="info-grid">
+              <div class="card info"><small>Nama Lengkap</small><strong>Lutfi Moch. Arif Mashuri</strong></div>
+              <div class="card info"><small>Tempat, Tanggal Lahir</small><strong>Bojonegoro 20-05-2008</strong></div>
+              <div class="card info"><small>Domisili</small><strong>Bojonegoro</strong></div>
+              <div class="card info"><small>Pendidikan &amp; Program Studi</small><strong>S1 Teknik Informatika</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-sub">Kombinasi keahlian teknis di bidang jaringan, server, dan pengembangan web bersama kemampuan kolaborasi tim.</p>
+
+        <h3 class="sub-title"><i data-lucide="terminal-square"></i> Technical Skills</h3>
+        <div class="skills-grid">
+          <div class="card skill" data-level="41">
+            <div class="skill-head"><span><i data-lucide="server"></i> Microsoft Word</span><b>41%</b></div>
+            <div class="bar"><div class="fill"></div></div>
+          </div>
+          <div class="card skill" data-level="55">
+            <div class="skill-head"><span><i data-lucide="palette"></i> Desain Grafis</span><b>55%</b></div>
+            <div class="bar"><div class="fill"></div></div>
+          </div>
+          <div class="card skill" data-level="70">
+            <div class="skill-head"><span><i data-lucide="network"></i> Computer Networking</span><b>70%</b></div>
+            <div class="bar"><div class="fill"></div></div>
+          </div>
+          <div class="card skill" data-level="60">
+            <div class="skill-head"><span><i data-lucide="cable"></i> Fiber Optic Installation</span><b>60%</b></div>
+            <div class="bar"><div class="fill"></div></div>
+          </div>
+
+        </div>
+
+        <h3 class="sub-title"><i data-lucide="lightbulb"></i> Soft Skills</h3>
+        <div class="soft-grid">
+          <div class="card soft"><i data-lucide="lightbulb"></i> Problem Solving</div>
+          <div class="card soft"><i data-lucide="users"></i> Teamwork</div>
+          <div class="card soft"><i data-lucide="messages-square"></i> Communication</div>
+          <div class="card soft"><i data-lucide="clock"></i> Time Management</div>
+          <div class="card soft"><i data-lucide="refresh-cw"></i> Adaptability</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="projects-head">
+          <div>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-sub">Implementasi nyata infrastruktur server, jaringan fiber optik, MikroTik, dan pengembangan web.</p>
+          </div>
+          <div class="filters" id="filters">
+            <button class="chip active" data-filter="all">Semua</button>
+            <button class="chip" data-filter="server">Server &amp; Linux</button>
+            <button class="chip" data-filter="network">Networking</button>
+            <button class="chip" data-filter="web">Web Dev</button>
+            <button class="chip" data-filter="design">Desain Grafis</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="card project" data-category="web">
+            <div class="thumb"><img src="assets/web.png" alt="Project 1" onerror="this.style.display='none'" /></div>
+            <div class="project-body">
+              <h3>Project 1 – Website Personal Portfolio</h3>
+              <p>Membuat website portofolio pribadi menggunakan HTML, CSS, dan JavaScript dengan tampilan responsif dan navigasi interaktif.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+          </article>
+          <article class="card project" data-category="network">
+            <div class="thumb"><img src="assets/fiber.jpg" alt="Project 2" onerror="this.style.display='none'" /></div>
+            <div class="project-body">
+              <h3>Project 2 – Instalasi Jaringan Fiber Optik</h3>
+              <p>Pemasangan link komunikasi fiber optik antar dua gedung, penyambungan &amp; terminasi kabel, serta pengukuran daya optik menggunakan Optical Power Meter (OPM).</p>
+              <div class="tags"><span>Fiber Optic</span><span>Splicing</span><span>OPM</span></div>
+            </div>
+          </article>
+          <article class="card project" data-category="design">
+            <div class="thumb"><img src="assets/makasih.jpg" alt="Project 3" onerror="this.style.display='none'" /></div>
+            <div class="project-body">
+              <h3>Project 3 – Desain Grafis &amp; Identitas Visual</h3>
+              <p>Perancangan materi visual kreatif meliputi desain poster, feed media sosial, logo, dan aset grafis modern dengan komposisi tipografi yang bersih.</p>
+              <div class="tags"><span>Branding</span><span>Poster &amp; Feed</span><span>Visual Layout</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <h2 class="section-title">Certificates</h2>
+        <p class="section-sub">Galeri sertifikasi yang dapat Anda sesuaikan sendiri dengan dokumen sertifikat resmi milik Anda.</p>
+
+        <div class="cert-grid">
+          <article class="card cert">
+            <div class="thumb pdf-thumb"><iframe src="assets/Graphic Designer .pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Pratinjau Sertifikat 1" loading="lazy" tabindex="-1"></iframe></div>
+            <div class="cert-body">
+              <div class="cert-meta"><span>Penyelenggara Pusat Pengembangan Talenta Digital</span><span>2026</span></div>
+              <h3>Fundamental of Junior Graphic Designer </h3>
+              <button class="link-btn" data-cert="assets/Graphic Designer .pdf" data-title="Fundamental of Junior Graphic Designer"><i data-lucide="search"></i> View Certificate</button>
+            </div>
+          </article>
+          <article class="card cert">
+            <div class="thumb pdf-thumb"><iframe src="assets/Graphic Designer inter.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Pratinjau Sertifikat 2" loading="lazy" tabindex="-1"></iframe></div>
+            <div class="cert-body">
+              <div class="cert-meta"><span>Penyelenggara Pusat Pengembangan Talenta Digital</span><span>2026</span></div>
+              <h3>Intermediate Junior Graphic Designer </h3>
+              <button class="link-btn" data-cert="assets/Graphic Designer inter.pdf" data-title="Intermediate Junior Graphic Designer"><i data-lucide="search"></i> View Certificate</button>
+            </div>
+          </article>
+          <article class="card cert">
+            <div class="thumb pdf-thumb"><iframe src="assets/Network Administrator.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Pratinjau Sertifikat 3" loading="lazy" tabindex="-1"></iframe></div>
+            <div class="cert-body">
+              <div class="cert-meta"><span>Penyelenggara Pusat Pengembangan Talenta Digital</span><span>2026</span></div>
+              <h3>Fundamental of Associate Network Administrator </h3>
+              <button class="link-btn" data-cert="assets/Network Administrator.pdf" data-title="Fundamental of Associate Network Administrator"><i data-lucide="search"></i> View Certificate</button>
+            </div>
+          </article>
+          <article class="card cert">
+            <div class="thumb pdf-thumb"><iframe src="assets/Network Administrator inter.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Pratinjau Sertifikat 4" loading="lazy" tabindex="-1"></iframe></div>
+            <div class="cert-body">
+              <div class="cert-meta"><span>Penyelenggara Pusat Pengembangan Talenta Digital</span><span>2026</span></div>
+              <h3>Intermediate of Associate Network Administrator </h3>
+              <button class="link-btn" data-cert="assets/Network Administrator inter.pdf" data-title="Intermediate of Associate Network Administrator"><i data-lucide="search"></i> View Certificate</button>
+            </div>
+          </article>
+          <article class="card cert">
+            <div class="thumb pdf-thumb"><iframe src="assets/Web Developer .pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Pratinjau Sertifikat 5" loading="lazy" tabindex="-1"></iframe></div>
+            <div class="cert-body">
+              <div class="cert-meta"><span>Penyelenggara Pusat Pengembangan Talenta Digital</span><span>2026</span></div>
+              <h3>Fundamental of Assistant Web Developer </h3>
+              <button class="link-btn" data-cert="assets/Web Developer .pdf" data-title="Fundamental of Assistant Web Developer"><i data-lucide="search"></i> View Certificate</button>
+            </div>
+          </article>
+          <article class="card cert">
+            <div class="thumb pdf-thumb"><iframe src="assets/dicoding.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Pratinjau Sertifikat 6" loading="lazy" tabindex="-1"></iframe></div>
+            <div class="cert-body">
+              <div class="cert-meta"><span>Penyelenggara Dicoding</span><span>2026</span></div>
+              <h3>Akselerasi Karier dan Produktivitas dengan Gemini</h3>
+              <button class="link-btn" data-cert="assets/dicoding.pdf" data-title="Akselerasi Karier dan Produktivitas dengan Gemini"><i data-lucide="search"></i> View Certificate</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-sub">Terhubung untuk peluang magang, kolaborasi proyek, atau diskusi seputar jaringan dan pengembangan sistem.</p>
+
+        <div class="contact-grid">
+          <a class="card contact" href="mailto:lutfimashuri06@email.com"><i data-lucide="mail"></i><div><b>Email</b><span>lutfimashuri06@gmail.com</span></div></a>
+          <a class="card contact" href="https://wa.me/6285188660656" target="_blank" rel="noopener"><i data-lucide="message-square-text"></i><div><b>WhatsApp</b><span>+62 851-8866-0656</span></div></a>
+          <a class="card contact" href="https://www.instagram.com/luf_py/" target="_blank" rel="noopener"><i data-lucide="camera"></i><div><b>Instagram</b><span>@luf-py</span></div></a>
+          <a class="card contact" href="https://www.linkedin.com/in/lutfi-mashuri-9a0257433/" target="_blank" rel="noopener"><i data-lucide="briefcase"></i><div><b>LinkedIn</b><span>Lutfi Mashuri</span></div></a>
+          <a class="card contact" href="https://github.com/lutfyyyyy" target="_blank" rel="noopener"><i data-lucide="terminal-square"></i><div><b>GitHub</b><span>github.com/lutfyyyyy</span></div></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Lutfi Moch. Arif Mashuri</strong>
+        <p>© 2026 Lutfi Moch. Arif Mashuri. All rights reserved.</p>
+      </div>
+      <p class="footer-mid">Designed &amp; Developed by Lutfi Moch Arif Mashuri</p>
+      <div class="socials">
+        <a href="mailto:lutfi.mashuri@email.com" aria-label="Email"><i data-lucide="mail"></i></a>
+        <a href="https://linkedin.com/in/lutfi-moch-arif-mashuri" aria-label="LinkedIn"><i data-lucide="briefcase"></i></a>
+        <a href="https://github.com/lutfimashuri" aria-label="GitHub"><i data-lucide="github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL SERTIFIKAT -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Tutup"><i data-lucide="x"></i></button>
+      <h3 id="modalTitle"></h3>
+      <iframe id="modalPdf" src="" title="Sertifikat"></iframe>
+      <a id="modalOpen" ></a>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@0.453.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
