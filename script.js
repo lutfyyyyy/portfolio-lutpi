@@ -75,6 +75,40 @@ document.addEventListener("DOMContentLoaded", () => {
     projects.forEach(p => p.classList.toggle("hide", f !== "all" && p.dataset.category !== f));
   }));
 
+   // ===== Sertifikat PDF (dirender ke canvas dengan PDF.js) =====
+  const pdfjs = window.pdfjsLib;
+  if (pdfjs) pdfjs.GlobalWorkerOptions.workerSrc =
+    "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+
+  const pdfCache = new Map();
+  const loadPdf = url => {
+    if (!pdfCache.has(url)) pdfCache.set(url, pdfjs.getDocument(encodeURI(url)).promise);
+    return pdfCache.get(url);
+  };
+
+  async function renderPage(pdf, num, canvas, targetWidth) {
+    const page = await pdf.getPage(num);
+    const base = page.getViewport({ scale: 1 });
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const vp = page.getViewport({ scale: (targetWidth / base.width) * dpr });
+    canvas.width = vp.width;
+    canvas.height = vp.height;
+    await page.render({ canvasContext: canvas.getContext("2d"), viewport: vp }).promise;
+  }
+
+  // Thumbnail: render halaman 1 saat kartu mulai terlihat (lazy)
+  const thumbObserver = new IntersectionObserver(entries => {
+    entries.forEach(async en => {
+      if (!en.isIntersecting) return;
+      thumbObserver.unobserve(en.target);
+      try {
+        const pdf = await loadPdf(en.target.dataset.pdf);
+        await renderPage(pdf, 1, en.target.querySelector("canvas"), 600);
+      } catch (err) { console.error("Gagal memuat PDF:", err); }
+    });
+  }, { rootMargin: "200px" });
+  if (pdfjs) document.querySelectorAll("[data-pdf]").forEach(el => thumbObserver.observe(el));
+ 
   // ===== Modal sertifikat (PDF) =====
   const modal = document.getElementById("modal");
   const modalPdf = document.getElementById("modalPdf");
